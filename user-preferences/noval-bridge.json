@@ -1,0 +1,45 @@
+{
+  "projectName": "noval-bridge",
+  "businessDescription": "General Cleaning Agency providing comprehensive cleaning services for private companies",
+  "brandName": "Noval-Bridge",
+  "primaryConversion": "Schedule a Consultation",
+  "targetAudience": {
+    "who": "Medium-sized companies (50-200 employees)",
+    "situation": "Growing businesses with dedicated office spaces needing reliable cleaning",
+    "problem": "Maintaining a clean, professional workspace without the hassle of managing cleaning staff",
+    "previousAttempts": "In-house cleaning, unreliable contractors, or no professional service"
+  },
+  "topObjections": [
+    "Price concerns - They think professional cleaning is too expensive",
+    "Trust issues - Worried about security, theft, or damage",
+    "Scheduling flexibility - Concerned about disruption to their work hours"
+  ],
+  "brandPersonality": ["Modern", "Clean", "Professional", "Trustworthy"],
+  "differentiator": "Unlike typical cleaning companies, Noval-Bridge offers eco-friendly products, flexible scheduling (including after-hours), and comprehensive services - all backed by certified, insured professionals",
+  "socialProof": {
+    "testimonials": true,
+    "customerCount": true,
+    "logos": false,
+    "press": false,
+    "awards": false,
+    "caseStudies": false,
+    "ratings": false,
+    "certifications": true
+  },
+  "availableAssets": [],
+  "technicalPreferences": {
+    "techStack": "html",
+    "integrations": {
+      "email": "",
+      "analytics": "",
+      "crm": "",
+      "payment": "",
+      "chat": "",
+      "forms": ""
+    },
+    "hosting": "vercel"
+  },
+  "designStyle": "Modern and Simplistic",
+  "collectedAt": "2026-01-24",
+  "status": "input_complete"
+}

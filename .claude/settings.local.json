@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout:*)",
+      "Bash(start \"\" \"C:\\\\Users\\\\Anit\\\\Downloads\\\\10x-Landing-Page-Skills\\\\projects\\\\noval-bridge\\\\build\\\\index.html\")",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(ls:*)",
+      "Bash(for dir in lp-copy lp-seo lp-design lp-analytics lp-inject lp-audit lp-optimize lp-funnel lp-leads lp-abtest lp-competitor lp-content lp-speed)",
+      "Bash(do cp -r \".claude/skills/$dir\" \".opencode/skills/$dir\")",
+      "Bash(done)",
+      "Bash(for file in cro-principles.md analytics-setup.md funnel-patterns.md lead-capture.md competitor-analysis.md speed-optimization.md abtest-framework.md js-injection.md domain-templates.md)",
+      "Bash(do cp \".claude/skills/landing-page/knowledge/$file\" \".opencode/skills/landing-page/knowledge/$file\")"
+    ]
+  }
+}
